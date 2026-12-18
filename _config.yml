@@ -9,7 +9,7 @@ disqus_shortname: 'danilotomasoni'
 author:
   name: 'Danilo Tomasoni'
 #  twitter_username: hellopascal
-# facebook_username: hellopascalschulthess
+ facebook_username: hellopascalschulthess
   github_username:  ciropom
   work_github_username:  t0masoni
   gitlab_username: ciropom
@@ -22,6 +22,7 @@ author:
 # slideshare_username: PascalSchulthess1
   nextcloud_username: dtomasoni@vegani.me
   company_link: https://web.archive.org/web/20251103180618/https://onebra.it/chi-siamo/
+  personal_website: https://veganscientist.org
 
 defaults:
   -

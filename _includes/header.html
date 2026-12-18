@@ -164,12 +164,24 @@
                 </li>
               {% endif %}
 
+
+		{% if site.author.personal_website %}
+                <!-- instagram -->
+                <li class="navigation__item">
+		    <a href="{{ site.author.personal_website }}" target="_blank">
+                    <i class="fa fa-globe"></i>
+                    <span class="label">Personal Blog</span>
+                  </a>
+                </li>
+              {% endif %}
+
+
 		{% if site.author.company_link %}
-                <!-- InstaGram -->
+                <!-- instagram -->
                 <li class="navigation__item">
 		    <a href="{{ site.author.company_link }}" target="_blank">
                     <i class="fa company"></i>
-                    <span class="label">ONEBra S.r.l.</span>
+                    <span class="label">onebra s.r.l.</span>
                   </a>
                 </li>
               {% endif %}
