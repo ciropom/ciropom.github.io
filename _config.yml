@@ -22,7 +22,7 @@ author:
 # slideshare_username: PascalSchulthess1
   nextcloud_username: dtomasoni@vegani.me
   company_link: https://web.archive.org/web/20251103180618/https://onebra.it/chi-siamo/
-  personal_website: https://veganscientist.org
+  personal_website: 'https://veganscientist.org'
 
 defaults:
   -
